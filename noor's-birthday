@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 18th Birthday Noor 🤎</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#080808;
+    color:#f7efe5;
+    font-family:"Cairo",sans-serif;
+    overflow-x:hidden;
+}
+
+:root{
+    --black:#080808;
+    --black2:#12100f;
+    --gold:#d6ad59;
+    --gold-light:#f5d995;
+    --burgundy:#4d0d1d;
+    --burgundy-light:#751c32;
+    --cream:#f7efe5;
+    --gray:#b8aea5;
+}
+
+/* ================= BACKGROUND ================= */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:-2;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(214,173,89,.12),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 80% 70%,
+            rgba(77,13,29,.30),
+            transparent 30%
+        );
+
+    pointer-events:none;
+}
+
+/* ================= STARS ================= */
+
+.stars{
+    position:fixed;
+    inset:0;
+    z-index:-1;
+    pointer-events:none;
+}
+
+.star{
+    position:absolute;
+    width:3px;
+    height:3px;
+    background:#f5d995;
+    border-radius:50%;
+
+    animation:
+        twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+
+    from{
+        opacity:.2;
+        transform:scale(.6);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1.5);
+    }
+
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:420px;
+    height:420px;
+
+    border:
+        1px solid
+        rgba(214,173,89,.35);
+
+    border-radius:50%;
+
+    box-shadow:
+        0 0 80px
+        rgba(214,173,89,.08);
+
+    animation:
+        rotate 15s linear infinite;
+}
+
+@keyframes rotate{
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+.small-title{
+
+    color:var(--gold-light);
+
+    letter-spacing:5px;
+
+    font-size:12px;
+
+    margin-bottom:20px;
+
+    position:relative;
+
+    z-index:2;
+}
+
+.hero h1{
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(45px,9vw,100px);
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+    position:relative;
+
+    z-index:2;
+}
+
+.hero h1 span{
+    color:var(--gold);
+}
+
+.hero p{
+
+    max-width:700px;
+
+    color:var(--gray);
+
+    font-size:18px;
+
+    line-height:2;
+
+    position:relative;
+
+    z-index:2;
+}
+
+/* ================= BUTTON ================= */
+
+.button{
+
+    margin-top:30px;
+
+    padding:14px 30px;
+
+    border-radius:50px;
+
+    border:
+        1px solid
+        var(--gold);
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--burgundy),
+            #21100f
+        );
+
+    color:white;
+
+    font-family:inherit;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    position:relative;
+
+    z-index:3;
+}
+
+.button:hover{
+
+    transform:
+        translateY(-5px);
+
+    box-shadow:
+        0 15px 40px
+        rgba(214,173,89,.18);
+}
+
+/* ================= SECTIONS ================= */
+
+section{
+
+    padding:
+        110px 8%;
+}
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:50px;
+}
+
+.label{
+
+    color:
+        var(--gold-light);
+
+    letter-spacing:4px;
+
+    font-size:12px;
+
+    font-weight:bold;
+}
+
+.section-title h2{
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(35px,6vw,60px);
+
+    margin-top:10px;
+}
+
+/* ================= LETTER ================= */
+
+.letter{
+
+    max-width:850px;
+
+    margin:auto;
+
+    padding:45px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #191512,
+            #0d0c0b
+        );
+
+    border:
+        1px solid
+        rgba(214,173,89,.25);
+
+    border-radius:25px;
+
+    line-height:2;
+
+    color:#ddd3ca;
+
+    box-shadow:
+        0 20px 70px
+        rgba(0,0,0,.4);
+
+    text-align:left;
+}
+
+.letter p{
+    margin-bottom:20px;
+}
+
+.signature{
+
+    color:
+        var(--gold-light);
+
+    font-weight:bold;
+
+    font-size:20px;
+
+    text-align:center;
+}
+
+/* ================= 18 REASONS ================= */
+
+.reasons-section{
+
+    background:
+        linear-gradient(
+            180deg,
+            #090909,
+            #18090e,
+            #090909
+        );
+}
+
+.reasons{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(230px,1fr)
+        );
+
+    gap:15px;
+}
+
+.reason{
+
+    padding:22px;
+
+    background:
+        rgba(255,255,255,.025);
+
+    border:
+        1px solid
+        rgba(214,173,89,.16);
+
+    border-radius:15px;
+
+    color:#ddd3ca;
+
+    transition:.3s;
+}
+
+.reason:hover{
+
+    transform:
+        translateY(-7px);
+
+    border-color:
+        var(--gold);
+
+    background:
+        rgba(214,173,89,.06);
+}
+
+/* ================= GALLERY ================= */
+
+.gallery{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:18px;
+}
+
+.photo{
+
+    min-height:260px;
+
+    border-radius:20px;
+
+    border:
+        1px dashed
+        rgba(214,173,89,.45);
+
+    background:
+        linear-gradient(
+            135deg,
+            #17110e,
+            #35101a
+        );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:
+        var(--gold-light);
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+.photo:hover{
+
+    transform:scale(1.02);
+
+    box-shadow:
+        0 15px 40px
+        rgba(214,173,89,.12);
+}
+
+.photo img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    position:absolute;
+}
+
+/* ================= CAKE ================= */
+
+.cake-section{
+
+    text-align:center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #35101a,
+            #090909 60%
+        );
+}
+
+.cake{
+
+    width:240px;
+
+    margin:
+        50px auto 20px;
+
+    position:relative;
+}
+
+.candle{
+
+    font-size:60px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    user-select:none;
+}
+
+.candle:hover{
+    transform:scale(1.15);
+}
+
+.cake-top{
+
+    height:55px;
+
+    background:
+        linear-gradient(
+            #f2d58d,
+            #99712c
+        );
+
+    border-radius:
+        18px 18px 5px 5px;
+}
+
+.cake-body{
+
+    height:100px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #351018,
+            #751c32,
+            #351018
+        );
+
+    border-radius:
+        5px 5px 20px 20px;
+
+    border-bottom:
+        6px solid
+        var(--gold);
+}
+
+#wish{
+
+    color:
+        var(--gold-light);
+
+    font-size:18px;
+}
+
+/* ================= FINAL ================= */
+
+.final{
+
+    min-height:80vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+        radial-gradient(
+            circle,
+            #42121f,
+            #080808 65%
+        );
+}
+
+.final h2{
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(40px,7vw,75px);
+
+    margin:
+        15px 0;
+}
+
+.final p{
+
+    max-width:650px;
+
+    color:#d0c5bc;
+
+    line-height:2;
+
+    font-size:18px;
+}
+
+/* ================= CONFETTI ================= */
+
+.confetti{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+}
+
+.confetti-piece{
+
+    position:absolute;
+
+    top:-30px;
+
+    width:9px;
+
+    height:16px;
+
+    animation:
+        fall 3s linear forwards;
+}
+
+@keyframes fall{
+
+    to{
+
+        transform:
+            translateY(100vh)
+            rotate(720deg);
+
+        opacity:0;
+    }
+
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+
+    padding:30px;
+
+    text-align:center;
+
+    color:#746c65;
+
+    border-top:
+        1px solid #211c18;
+
+    font-size:12px;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:700px){
+
+    section{
+        padding:80px 6%;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .letter{
+
+        padding:25px;
+
+        font-size:15px;
+    }
+
+    .gallery{
+
+        grid-template-columns:
+            1fr 1fr;
+    }
+
+}
+
+@media(max-width:450px){
+
+    .gallery{
+
+        grid-template-columns:
+            1fr;
+    }
+
+    .photo{
+        min-height:220px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- ================= STARS ================= -->
+
+<div class="stars" id="stars"></div>
+
+
+<!-- ================= HERO ================= -->
+
+<header class="hero">
+
+    <div class="small-title">
+
+        A SPECIAL DAY
+        FOR A SPECIAL SOUL
+
+    </div>
+
+
+    <h1>
+
+        Happy Birthday,
+
+        <span>Noor</span>
+
+        🤎
+
+    </h1>
+
+
+    <p>
+
+        Today isn't just another day...
+
+        It's the day the world became
+        a little brighter because you
+        were born.
+
+    </p>
+
+
+    <button
+        class="button"
+        onclick="scrollToSection('message')"
+    >
+
+        Open Your Surprise ✨
+
+    </button>
+
+</header>
+
+
+
+<!-- ================= MESSAGE ================= -->
+
+<section id="message">
+
+    <div class="section-title">
+
+        <div class="label">
+
+            FROM MY HEART
+
+        </div>
+
+
+        <h2>
+
+            To Noor,
+            My Sister & My Favorite Person 🤍
+
+        </h2>
+
+    </div>
+
+
+    <div class="letter">
+
+        <p>
+
+            Maybe no matter how much I write,
+            words will never be enough to explain
+            how much you mean to me.
+
+        </p>
+
+
+        <p>
+
+            You're not just my sister.
+
+            You're one of the most beautiful
+            blessings life has given me.
+
+        </p>
+
+
+        <p>
+
+            Having you in my life makes
+            ordinary moments feel special.
+
+            And the memories we make together
+            are memories I will always keep
+            close to my heart.
+
+        </p>
+
+
+        <p>
+
+            Today, as you turn
+
+            <strong>18</strong>,
+
+            I wish you a year filled with
+            happiness, peace, beautiful surprises,
+            and everything you've ever dreamed of.
+
+        </p>
+
+
+        <p>
+
+            I hope you always stay strong,
+            keep believing in yourself,
+            and never forget how special you are.
+
+        </p>
+
+
+        <p class="signature">
+
+            I love you, Noor...
+
+            More than words could ever explain. 🤎
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= 18 REASONS ================= -->
+
+<section class="reasons-section">
+
+
+    <div class="section-title">
+
+        <div class="label">
+
+            18 REASONS
+
+        </div>
+
+
+        <h2>
+
+            18 Reasons Why You're Special 💫
+
+        </h2>
+
+    </div>
+
+
+    <div class="reasons">
+
+
+        <div class="reason">
+
+            01 — Your presence feels like home. 🤎
+
+        </div>
+
+
+        <div class="reason">
+
+            02 — Your smile can change the mood.
+
+        </div>
+
+
+        <div class="reason">
+
+            03 — You have such a beautiful heart.
+
+        </div>
+
+
+        <div class="reason">
+
+            04 — You will always have a special place in my heart.
+
+        </div>
+
+
+        <div class="reason">
+
+            05 — Our memories are unforgettable.
+
+        </div>
+
+
+        <div class="reason">
+
+            06 — You know how to be there when it matters.
+
+        </div>
+
+
+        <div class="reason">
+
+            07 — You make difficult days feel easier.
+
+        </div>
+
+
+        <div class="reason">
+
+            08 — Your personality is one of a kind.
+
+        </div>
+
+
+        <div class="reason">
+
+            09 — You have your own special light.
+
+        </div>
+
+
+        <div class="reason">
+
+            10 — Even our silly fights become funny memories. 😂
+
+        </div>
+
+
+        <div class="reason">
+
+            11 — You make ordinary moments beautiful.
+
+        </div>
+
+
+        <div class="reason">
+
+            12 — You deserve every beautiful thing in life.
+
+        </div>
+
+
+        <div class="reason">
+
+            13 — I'm proud of the person you're becoming.
+
+        </div>
+
+
+        <div class="reason">
+
+            14 — Having you as my sister is a blessing.
+
+        </div>
+
+
+        <div class="reason">
+
+            15 — Watching you grow is something special.
+
+        </div>
+
+
+        <div class="reason">
+
+            16 — You deserve the happiest life.
+
+        </div>
+
+
+        <div class="reason">
+
+            17 — I'll always be cheering for you.
+
+        </div>
+
+
+        <div class="reason">
+
+            18 — Because you're simply... Noor. 🤎
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= GALLERY ================= -->
+
+<section>
+
+
+    <div class="section-title">
+
+        <div class="label">
+
+            OUR MEMORIES
+
+        </div>
+
+
+        <h2>
+
+            Memories 📸
+
+        </h2>
+
+
+        <p style="color:#aaa;">
+
+            Replace these boxes with your favorite photos together. 🤎
+
+        </p>
+
+    </div>
+
+
+    <div class="gallery">
+
+
+        <div class="photo">
+
+            <span>
+
+                Our First Memory 📷
+
+            </span>
+
+        </div>
+
+
+        <div class="photo">
+
+            <span>
+
+                Best Day Ever 📷
+
+            </span>
+
+        </div>
+
+
+        <div class="photo">
+
+            <span>
+
+                Beautiful Memory 📷
+
+            </span>
+
+        </div>
+
+
+        <div class="photo">
+
+            <span>
+
+                That One Crazy Day 😂
+
+            </span>
+
+        </div>
+
+
+        <div class="photo">
+
+            <span>
+
+                Forever Memories 🤎
+
+            </span>
+
+        </div>
+
+
+        <div class="photo">
+
+            <span>
+
+                Us Together ✨
+
+            </span>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CAKE ================= -->
+
+<section class="cake-section">
+
+
+    <div class="section-title">
+
+        <div class="label">
+
+            MAKE A WISH
+
+        </div>
+
+
+        <h2>
+
+            18 Candles 🎂
+
+        </h2>
+
+    </div>
+
+
+    <div class="cake">
+
+
+        <div
+            class="candle"
+            onclick="blowCandle(this)"
+        >
+
+            🕯️
+
+        </div>
+
+
+        <div class="cake-top"></div>
+
+
+        <div class="cake-body"></div>
+
+    </div>
+
+
+    <p id="wish">
+
+        Click the candle
+        and make a wish... ✨
+
+    </p>
+
+</section>
+
+
+
+<!-- ================= FINAL ================= -->
+
+<section class="final">
+
+
+    <div
+        class="confetti"
+        id="confetti"
+    ></div>
+
+
+    <div class="label">
+
+        ONE LAST THING
+
+    </div>
+
+
+    <h2>
+
+        Keep Shining, Noor. 🤎
+
+    </h2>
+
+
+    <p>
+
+        No matter how much we grow,
+        I hope these memories always
+        stay close to our hearts.
+
+        Here's to 18 beautiful years
+        and many more unforgettable
+        ones to come.
+
+    </p>
+
+
+    <button
+        class="button"
+        onclick="celebrate()"
+    >
+
+        One Last Surprise 🎉
+
+    </button>
+
+</section>
+
+
+
+<footer>
+
+    Made with love for Noor • 18 🤎✨
+
+</footer>
+
+
+
+<script>
+
+/* ================= CREATE STARS ================= */
+
+const starsContainer =
+    document.getElementById("stars");
+
+
+for(let i = 0; i < 100; i++){
+
+    const star =
+        document.createElement("div");
+
+    star.classList.add("star");
+
+
+    star.style.left =
+        Math.random() * 100 + "%";
+
+
+    star.style.top =
+        Math.random() * 100 + "%";
+
+
+    star.style.animationDelay =
+        Math.random() * 2 + "s";
+
+
+    starsContainer.appendChild(star);
+
+}
+
+
+
+/* ================= SCROLL ================= */
+
+function scrollToSection(id){
+
+    document
+        .getElementById(id)
+        .scrollIntoView({
+            behavior:"smooth"
+        });
+
+}
+
+
+
+/* ================= CANDLE ================= */
+
+function blowCandle(candle){
+
+    candle.innerHTML = "✨";
+
+
+    document.getElementById("wish")
+        .innerHTML =
+        "The wish has been made... May every dream come true, Noor. 🤎✨";
+
+
+    celebrate();
+
+}
+
+
+
+/* ================= CONFETTI ================= */
+
+function celebrate(){
+
+    const container =
+        document.getElementById("confetti");
+
+
+    const colors = [
+
+        "#d6ad59",
+        "#f5d995",
+        "#4d0d1d",
+        "#ffffff"
+
+    ];
+
+
+    for(let i = 0; i < 100; i++){
+
+        const piece =
+            document.createElement("span");
+
+
+        piece.classList.add(
+            "confetti-piece"
+        );
+
+
+        piece.style.left =
+            Math.random() * 100 + "%";
+
+
+        piece.style.background =
+            colors[
+                Math.floor(
+                    Math.random() *
+                    colors.length
+                )
+            ];
+
+
+        piece.style.animationDelay =
+            Math.random() * 1.5 + "s";
+
+
+        piece.style.transform =
+            `rotate(${Math.random()*360}deg)`;
+
+
+        container.appendChild(piece);
+
+
+        setTimeout(() => {
+
+            piece.remove();
+
+        },4000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
